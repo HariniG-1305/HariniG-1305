@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Harini G 👋
 
-<!--
-**HariniG-1305/HariniG-1305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year B.Tech Information Technology student.
 
-Here are some ideas to get you started:
+💻 Interested in Artificial Intelligence, Machine Learning, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently strengthening my Python and SQL skills while building practical projects.
+
+## 🚀 Projects
+- **CampusFixx** — Campus complaint management system.
+- **Smart Waste Management** — AI and IoT-based waste segregation and monitoring system.
+
+## 🛠️ Technologies
+- Python
+- SQL / MySQL
+- NumPy and Pandas
+- Git and GitHub
+
+## 🎯 Career Goal
+Seeking internship opportunities to gain hands-on experience, strengthen my technical skills, and contribute to meaningful technology projects.
+
+## 📫 Connect with Me
+[LinkedIn](https://www.linkedin.com/in/harini1305-g/) | [GitHub](https://github.com/HariniG-1305)
