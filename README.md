@@ -1,116 +1,94 @@
 # Hi 👋, I'm Harini G
 
-### 🎓 Final-Year B.Tech Information Technology Student | Aspiring Software Developer
+### Final-Year B.Tech Information Technology Student | Aspiring IT Professional
 
-Passionate about Artificial Intelligence, Machine Learning, and Data Science, with an interest in building practical technology solutions that solve real-world problems.
+I'm a final-year Information Technology student passionate about building practical technology solutions and exploring different areas of the IT industry. I enjoy working with programming, databases, Artificial Intelligence, and software-based applications.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=AI+%26+Machine+Learning+Enthusiast;Python+%26+SQL+Learner;Data+Science+Explorer;Building+Practical+Projects" alt="Typing SVG" />
-</p>
+I'm continuously strengthening my technical skills, developing projects, and exploring opportunities to apply my knowledge to real-world challenges.
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 Final-year B.Tech Information Technology student.
-- 🤖 Interested in Artificial Intelligence and Machine Learning.
-- 📊 Exploring Data Science and data-driven solutions.
-- 💻 Strengthening my Python and SQL programming skills.
-- 🚀 Building practical projects to apply my technical knowledge.
-- 🌱 Continuously learning new technologies and improving my problem-solving abilities.
-- 🎯 Seeking internship opportunities to gain hands-on industry experience and contribute to meaningful technology projects.
+- 💻 Interested in programming, software development, and emerging technologies.
+- 🤖 Exploring Artificial Intelligence, Machine Learning, and Data Science.
+- 🗄️ Developing knowledge in Python, SQL, and database management.
+- 🚀 Building practical academic and technology projects.
+- 🏆 Recipient of the Dr. APJ Abdul Kalam Best Engineering Student Award.
+- 🌱 Always learning, improving problem-solving skills, and exploring new technologies.
+- 🎯 Open to IT internships and entry-level opportunities.
 
 ---
 
 ## 🛠️ Technical Skills
 
-### 💻 Programming Languages
+**Programming Languages**
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-</p>
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>   \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)" alt="Java"/>   \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)" alt="C"/>   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="SQL"/> \</p>
 
-### 🤖 AI, Machine Learning & Data Science
+**AI, Machine Learning & Data Science**
 
-<p>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Machine Learning" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy"/>
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas"/>
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)" alt="Machine Learning"/>
+\</p>
 
-### 🗄️ Database
+**Database Management**
 
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL"/>
+\</p>
 
-### 🔧 Tools & Platforms
+**Tools & Platforms**
 
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" alt="Git"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \<img src="[https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)" alt="Arduino IDE"/>
+\</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏫 CampusFixx — Campus Complaint Management System
+### ♻️ AI-Driven Smart Waste Segregation and Monitoring System
 
-A digital campus complaint management solution designed to help streamline issue reporting and support the tracking and resolution of campus-related concerns.
+An AI- and IoT-based project designed to automate waste segregation and improve waste monitoring through intelligent detection, sensor integration, and cloud-connected monitoring.
 
-**Focus Areas:** Complaint Management · Digital Solutions · Campus Services
+**Technologies & Concepts:** Artificial Intelligence · IoT · ESP32 · Sensors · Cloud Integration
 
-### ♻️ Smart Waste Management System
+### 🏫 CampusFixx – Campus Complaint Management System
 
-An AI- and IoT-based project focused on smart waste segregation and monitoring to support efficient waste management and more sustainable campus environments.
+A digital complaint management application designed to simplify campus issue reporting, streamline complaint tracking, and support efficient communication between students and administrators.
 
-**Focus Areas:** Artificial Intelligence · Internet of Things · Waste Monitoring
+**Focus Areas:** Application Development · Complaint Management · Database Management
 
 ---
 
-## 🎯 Career Objective
+## 🏆 Achievements & Recognition
 
-Aspiring technology professional seeking internship opportunities in software development, Artificial Intelligence, Machine Learning, or Data Science. Eager to gain hands-on industry experience, strengthen technical expertise, collaborate with experienced professionals, and contribute to innovative real-world projects.
+- 🥇 Dr. APJ Abdul Kalam Best Engineering Student Award.
+- 🌟 Participated in technical events and project-based competitions and won multiple prizes.
 
 ---
 
 ## 📚 Currently Learning
 
-- 🐍 Python programming and practical applications.
-- 🗄️ SQL and MySQL database management.
-- 📊 Data manipulation and analysis using NumPy and Pandas.
-- 🤖 Fundamentals of Artificial Intelligence and Machine Learning.
-- 🚀 Practical project development and problem-solving.
-
----
-
-## 💡 Professional Interests
-
-- Artificial Intelligence & Machine Learning
-- Data Science & Data Analysis
-- Python Programming
-- SQL & Database Management
-- Innovative Technology Solutions
-- Software Development
-- Internship & Career Opportunities
+- Python programming and practical applications.
+- SQL and MySQL database management.
+- Data manipulation and analysis using NumPy and Pandas.
+- Artificial Intelligence and Machine Learning fundamentals.
+- Software development and practical problem-solving.
+- Improving programming and technical interview skills.
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://github.com/HariniG-1305">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
-  </a>
-  <a href="https://www.linkedin.com/in/harini1305-g/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Profile" />
-  </a>
-</p>
+\<p>   \<a href="[https://github.com/HariniG-1305](https://github.com/HariniG-1305)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://www.linkedin.com/in/harini1305-g/](https://www.linkedin.com/in/harini1305-g/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a> \</p>
 
 ---
 
-<p align="center">
-  <i>✨ Learning every day, building practical solutions, and growing through technology.</i>
-</p>
+\<p align="center">   \<i>Learning continuously. Building meaningfully. Growing through technology. ✨\</i> \</p>
