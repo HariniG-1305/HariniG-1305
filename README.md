@@ -36,6 +36,8 @@ Paavai Engineering College
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
@@ -85,16 +87,6 @@ An AI- and IoT-based project focused on smart waste segregation and monitoring t
 ## 🎯 Career Objective
 
 Aspiring technology professional seeking internship opportunities in software development, Artificial Intelligence, Machine Learning, or Data Science. Eager to gain hands-on industry experience, strengthen technical expertise, collaborate with experienced professionals, and contribute to innovative real-world projects.
-
----
-
-## 📚 Currently Learning
-
-- 🐍 Python programming and practical applications.
-- 🗄️ SQL and MySQL database management.
-- 📊 Data manipulation and analysis using NumPy and Pandas.
-- 🤖 Fundamentals of Artificial Intelligence and Machine Learning.
-- 🚀 Practical project development and problem-solving.
 
 ---
 
