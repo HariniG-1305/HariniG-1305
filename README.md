@@ -16,6 +16,7 @@ Passionate about Artificial Intelligence, Machine Learning, and Data Science, wi
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 📊 Exploring Data Science and data-driven solutions.
 - 💻 Strengthening my Python and SQL programming skills.
+- 🏆 Recipient of the **Dr. APJ Abdul Kalam Best Engineering Student Award** for academic excellence and extracurricular contributions.
 - 🚀 Building practical projects to apply my technical knowledge.
 - 🌱 Continuously learning new technologies and improving my problem-solving abilities.
 - 🎯 Seeking internship opportunities to gain hands-on industry experience and contribute to meaningful technology projects.
