@@ -21,6 +21,14 @@ Passionate about Artificial Intelligence, Machine Learning, and Data Science, wi
 - 🎯 Seeking internship opportunities to gain hands-on industry experience and contribute to meaningful technology projects.
 
 ---
+## 🎓 Education
+
+**Bachelor of Technology – Information Technology**
+
+Paavai Engineering College
+
+- CGPA: 9.43/10
+- Currently pursuing final year
 
 ## 🛠️ Technical Skills
 
@@ -53,6 +61,10 @@ Passionate about Artificial Intelligence, Machine Learning, and Data Science, wi
 </p>
 
 ---
+## 🏆 Awards & Recognition
+
+- **Dr. APJ Abdul Kalam Best Engineering Student Award** – Recognized for academic excellence, extracurricular involvement, and contributions to college activities.
+
 
 ## 🚀 Featured Projects
 
@@ -114,4 +126,4 @@ Aspiring technology professional seeking internship opportunities in software de
 <p align="center">
   <i>✨ Learning every day, building practical solutions, and growing through technology.</i>
 </p>
- edit ths properly
+ 
