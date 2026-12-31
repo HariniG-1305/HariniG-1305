@@ -84,12 +84,6 @@ An AI- and IoT-based project focused on smart waste segregation and monitoring t
 
 ---
 
-## 🎯 Career Objective
-
-Aspiring technology professional seeking internship opportunities in software development, Artificial Intelligence, Machine Learning, or Data Science. Eager to gain hands-on industry experience, strengthen technical expertise, collaborate with experienced professionals, and contribute to innovative real-world projects.
-
----
-
 ## 💡 Professional Interests
 
 - Artificial Intelligence & Machine Learning
